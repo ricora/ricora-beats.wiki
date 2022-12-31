@@ -20,26 +20,29 @@ Welcome to the ricora-beats wiki!
     <td>Webブラウザゲーム(PC, スマホ, タブレット等)</td>
   </tr>
   <tr>
-    <th>主な使用技術</th>
-    <td>Phaser, TypeScript</td>
-  </tr>
-  <tr>
     <th>操作デバイス</th>
-    <td>キーボード, タッチパネル</td>
+    <td>タッチパネル, キーボード</td>
   </tr>
   <tr>
     <th>楽曲</th>
     <td><a href="https://music.tus-ricora.com/">RICORA音楽班</a></td>
   </tr>
   <tr>
-    <th>コーディング</th>
+    <th>プログラム</th>
     <td><a href="https://alg.tus-ricora.com/">RICORAプログラミング班</a></td>
   </tr>
   <tr>
     <th>URL</th>
     <td><a href="https://beats.tus-ricora.com/">https://beats.tus-ricora.com/</a></td>
   </tr>
+  <tr>
+    <th>GitHub Repository</th>
+    <td><a href="https://github.com/RICORA/ricora-beats/">https://github.com/RICORA/ricora-beats/</a></td>
+  </tr>
 </table>
+
+### RICORA Beatsについて
+[RICORA Beats](https://github.com/RICORA/ricora-beats/)は[東京理科大学 電子計算機研究会RICORA](https://tus-ricora.com/)の有志部員によって制作された音楽(リズム)ゲームです。より多くの人にプレーしてほしいという思想の元、導入の敷居が低い[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)対応のWebアプリとして開発され、タッチ操作とキーボード操作のどちらでも遊べるマルチプラットフォームアプリとして設計されています。楽曲を<a href="https://music.tus-ricora.com/">音楽班</a>が、プログラムを<a href="https://alg.tus-ricora.com/">プログラミング班</a>が主に担当しています。
 
 ### スクリーンショット
 <img src="https://user-images.githubusercontent.com/52315048/210118812-0bcff5a4-607b-4555-ac3b-952f46aef926.png" width="640px" height="360px">
