@@ -38,13 +38,53 @@ Welcome to the ricora-beats wiki!
 </table>
 
 ### スクリーンショット
-  <img src="https://user-images.githubusercontent.com/52315048/210118812-0bcff5a4-607b-4555-ac3b-952f46aef926.png" width="640px" height="360px">
-  <img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px" height="360px">
-  <img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
-  <img src="https://user-images.githubusercontent.com/52315048/210119985-7a97cdd7-e0c7-47eb-a664-34d072292452.png" width="640px" height="360px">
-  <img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210118812-0bcff5a4-607b-4555-ac3b-952f46aef926.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210119985-7a97cdd7-e0c7-47eb-a664-34d072292452.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
 
 ## 遊び方
+**このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリかのように快適にゲーム楽しむことができます。**
+
+### 選曲シーン
+選曲シーンでは楽曲選択の他に、難易度や使用するキー(レーン)の数の変更、プレー設定、IR(インターネットランキング)へのログイン、クレジットの閲覧などを行えます。
+
+<img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px" height="360px">
+
+#### 難易度
+難易度は4つあります。
+
+- ![BEGINNER](https://user-images.githubusercontent.com/52315048/206917185-022f8b66-c1e8-438d-97c0-25931fbadd5c.png)
+  - 簡単
+- ![STANDARD](https://user-images.githubusercontent.com/52315048/206917188-2eacd8b4-59eb-4e9b-b153-48d989a37b93.png)
+  - 普通
+- ![ADVANCED](https://user-images.githubusercontent.com/52315048/206917191-de1ce94f-5a2b-4685-89d5-50b09e5e9807.png)
+  - 難しい
+- ![EXTRA](https://user-images.githubusercontent.com/52315048/206917195-de60667a-b5ff-494a-928e-71bb85344470.png)
+  - タブレット端末での置きプレイやNキーロールオーバー対応のキーボードの使用を前提とした高難易度
+
+#### プレー設定
+
+<img src="https://user-images.githubusercontent.com/52315048/210120548-bdf6b5a2-071f-4e10-80d6-3d51ed91e9cb.png" width="640px" height="360px">
+
+#### IR(インターネットランキング)
+
+<img src="https://user-images.githubusercontent.com/52315048/210120635-ac83a978-eb1f-4d85-ad7b-54535dd17d8a.png" width="640px" height="360px">
+
+アカウントを作成し認証を行うとプレーの結果がランキングサーバーに送信されるようになります。また、送信されたスコアを元に総合順位が計算されます。
+
+### プレイシーン
+
+<img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
+
+ノーツが画面下の赤いラインに重なるタイミングでタッチまたはキーボード入力を行います。ノーツは通常ノーツと長押しノーツの2種類があります。長押しノーツは終点が赤いラインを通過するまで入力を続けてください。また終点ぴったりで入力を止める必要はありません。
+
+タッチ操作の場合、階段状に配置されたノーツはなぞる(スワイプ)ことでも処理できます。
+
+<img src="https://user-images.githubusercontent.com/52315048/210121270-d2f9ccfe-9ffd-4e2b-8510-0e9c6639706f.png" width="640px" height="360px">
+
+各レーンに対応するキーはプレー開始前に割り当てが表示されます。
 
 ## よくある質問
 
