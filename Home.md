@@ -35,6 +35,10 @@ Welcome to the ricora-beats wiki!
     <th>コーディング</th>
     <td><a href="https://alg.tus-ricora.com/">RICORAプログラミング班</a></td>
   </tr>
+  <tr>
+    <th>URL</th>
+    <td><a href="https://beats.tus-ricora.com/">https://beats.tus-ricora.com/</a></td>
+  </tr>
 </table>
 
 ### スクリーンショット
@@ -48,12 +52,12 @@ Welcome to the ricora-beats wiki!
 **このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリかのように快適にゲーム楽しむことができます。**
 
 ### 選曲シーン
-選曲シーンでは楽曲選択の他に、難易度や使用するキー(レーン)の数の変更、プレー設定、IR(インターネットランキング)へのログイン、クレジットの閲覧などを行えます。
+楽曲選択の他に、難易度や使用するキー(レーン)の数の変更、プレー設定、IR(インターネットランキング)へのログイン、クレジットの閲覧などを行えます。
 
 <img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px" height="360px">
 
 #### 難易度
-難易度は4つあります。
+難易度は以下の4つから選びます。
 
 - ![BEGINNER](https://user-images.githubusercontent.com/52315048/206917185-022f8b66-c1e8-438d-97c0-25931fbadd5c.png)
   - 簡単
@@ -64,9 +68,23 @@ Welcome to the ricora-beats wiki!
 - ![EXTRA](https://user-images.githubusercontent.com/52315048/206917195-de60667a-b5ff-494a-928e-71bb85344470.png)
   - タブレット端末での置きプレイやNキーロールオーバー対応のキーボードの使用を前提とした高難易度
 
+#### キーの数
+キーの数は以下の4つから選びます。キーボードでのプレイの場合に使用するキーはそれぞれ以下の通りです。
+
+- ![4 KEYS](https://user-images.githubusercontent.com/52315048/210130305-a2067246-3b94-460d-bd6a-8b30c36e928b.png)
+  - `D`, `F`, `J`, `K`
+- ![5 KEYS](https://user-images.githubusercontent.com/52315048/210130306-4766e5e5-542e-480c-bc3c-432c1b66507d.png)
+  - `D`, `F`, `SPACE`, `J`, `K`
+- ![6 KEYS](https://user-images.githubusercontent.com/52315048/210130310-22596779-ca6f-4c84-a9df-afdd38748111.png)
+  - `S`, `D`, `F`, `J`, `K`, `L`
+- ![7 KEYS](https://user-images.githubusercontent.com/52315048/210130311-470694bc-3856-446f-bb08-b6a3efe56157.png)
+  - `S`, `D`, `F`, `SPACE`, `J`, `K`, `L`
+
 #### プレー設定
 
 <img src="https://user-images.githubusercontent.com/52315048/210120548-bdf6b5a2-071f-4e10-80d6-3d51ed91e9cb.png" width="640px" height="360px">
+
+ノーツの速さや見た目を変更できます。
 
 #### IR(インターネットランキング)
 
@@ -74,11 +92,11 @@ Welcome to the ricora-beats wiki!
 
 アカウントを作成し認証を行うとプレーの結果がランキングサーバーに送信されるようになります。また、送信されたスコアを元に総合順位が計算されます。
 
-### プレイシーン
+### プレーシーン
 
 <img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
 
-ノーツが画面下の赤いラインに重なるタイミングでタッチまたはキーボード入力を行います。ノーツは通常ノーツと長押しノーツの2種類があります。長押しノーツは終点が赤いラインを通過するまで入力を続けてください。また終点ぴったりで入力を止める必要はありません。
+ノーツが画面下の赤いラインに重なるタイミングでタッチまたはキーボード入力を行います。ノーツには通常ノーツと長押しノーツの2種類があり、長押しノーツは終点が赤いラインを通過するまで入力を続けてください。また長押しノーツは終点ぴったりで入力を止める必要はありません。
 
 タッチ操作の場合、階段状に配置されたノーツはなぞる(スワイプ)ことでも処理できます。
 
@@ -86,8 +104,18 @@ Welcome to the ricora-beats wiki!
 
 各レーンに対応するキーはプレー開始前に割り当てが表示されます。
 
+### リザルトシーン
+
+<img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
+
+プレーの結果を確認できます。
+
 ## よくある質問
 
 ### iOSで十分なスペックがありそうなのに動作が異常に重い
 
 設定アプリを開き、Safari -> 詳細設定 -> Experimental FeaturesのWebGL via Metalを無効にしてください。
+
+### バグ報告、意見や要望を伝えたい
+
+RICORA BeatsのGitHubリポジトリの[Issues](https://github.com/RICORA/ricora-beats/issues)、またはRICORAのTwitterアカウント[@ricora_alg](https://twitter.com/ricora_alg)のDM(ダイレクトメッセージ)から報告をお願いします。
