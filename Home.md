@@ -144,4 +144,4 @@ Welcome to the ricora-beats wiki!
 
 ### バグ報告、意見や要望を伝えたい
 
-RICORA BeatsのGitHubリポジトリの[Issues](https://github.com/RICORA/ricora-beats/issues)、またはRICORAのTwitterアカウント[@ricora_alg](https://twitter.com/ricora_alg)のDM(ダイレクトメッセージ)から報告をお願いします。
+RICORA BeatsのGitHubリポジトリの[Issues](https://github.com/RICORA/ricora-beats/issues)、またはRICORAプログラミング班のTwitterアカウント[@ricora_alg](https://twitter.com/ricora_alg)のDM(ダイレクトメッセージ)から報告をお願いします。
