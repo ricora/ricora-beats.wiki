@@ -92,6 +92,8 @@ Welcome to the ricora-beats wiki!
 
 アカウントを作成し認証を行うとプレーの結果がランキングサーバーに送信されるようになります。また、送信されたスコアを元に総合順位が計算されます。
 
+後日ランキングの閲覧に特化したWebサイトが公開される予定です。
+
 ### プレーシーン
 
 <img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
@@ -109,6 +111,27 @@ Welcome to the ricora-beats wiki!
 <img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
 
 プレーの結果を確認できます。
+
+## 収録楽曲
+
+楽曲や譜面は随時追加されます。
+
+| 曲名 | アーティスト | 基本BPM | 画像 | 譜面 |
+| :-: | :-: | :-: | :-: | :-: |
+|Rainy Rainy Summer|udokatsu||<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/udokatsu%20-%20Rainy%20Rainy%20Summer/dawn.png" width="80">|
+|LOVE☆TUNE|ODAMAKI|183|<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/ODAMAKI%20-%20LOVE%E2%98%86TUNE/jacket.png" width="80">|<img src="https://user-images.githubusercontent.com/52315048/206917185-022f8b66-c1e8-438d-97c0-25931fbadd5c.png" width="80"><br><img src="https://user-images.githubusercontent.com/52315048/206917188-2eacd8b4-59eb-4e9b-b153-48d989a37b93.png" width="80"><br><img src="https://user-images.githubusercontent.com/52315048/206917191-de1ce94f-5a2b-4685-89d5-50b09e5e9807.png" width="80">|
+|てんてこまいまい|ODAMAKI|165|<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/ODAMAKI%20-%20%E3%81%A6%E3%82%93%E3%81%A6%E3%81%93%E3%81%BE%E3%81%84%E3%81%BE%E3%81%84/jacket.png" width="80">|<img src="https://user-images.githubusercontent.com/52315048/206917185-022f8b66-c1e8-438d-97c0-25931fbadd5c.png" width="80"><br><img src="https://user-images.githubusercontent.com/52315048/206917188-2eacd8b4-59eb-4e9b-b153-48d989a37b93.png" width="80">|
+|Lost Artifact|YurA|174|<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/YurA%20-%20Lost%20Artifact/LostArtifactCover.png" width="80">|<img src="https://user-images.githubusercontent.com/52315048/206917188-2eacd8b4-59eb-4e9b-b153-48d989a37b93.png" width="80"><br><img src="https://user-images.githubusercontent.com/52315048/206917191-de1ce94f-5a2b-4685-89d5-50b09e5e9807.png" width="80">|
+|Talent Show|YurA|135|<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/YurA%20-%20Talent%20Show/TalentShowCover.png" width="80">|||
+|Daylight Fantasy|ろんぽう/うどかつ||<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/%E3%82%8D%E3%82%93%E3%81%BD%E3%81%86%26%E3%81%86%E3%81%A9%E3%81%8B%E3%81%A4%20-%20Daylight%20Fantasy/hakuchu.png" width="80">|
+|誰そ見しか楽園|まいはね||<img src="https://raw.githubusercontent.com/RICORA/ricora-beats-beatmap/main/%E3%81%BE%E3%81%84%E3%81%AF%E3%81%AD%20-%20%E8%AA%B0%E3%81%9D%E8%A6%8B%E3%81%97%E3%81%8B%E6%A5%BD%E5%9C%92/ta.png" width="80">|
+
+<!--
+<img src="https://user-images.githubusercontent.com/52315048/206917185-022f8b66-c1e8-438d-97c0-25931fbadd5c.png" width="80">
+<img src="https://user-images.githubusercontent.com/52315048/206917188-2eacd8b4-59eb-4e9b-b153-48d989a37b93.png" width="80">
+<img src="https://user-images.githubusercontent.com/52315048/206917191-de1ce94f-5a2b-4685-89d5-50b09e5e9807.png" width="80">
+<img src="https://user-images.githubusercontent.com/52315048/206917195-de60667a-b5ff-494a-928e-71bb85344470.png" width="80">
+-->
 
 ## よくある質問
 
