@@ -32,8 +32,12 @@ Welcome to the ricora-beats wiki!
     <td><a href="https://alg.tus-ricora.com/">RICORAプログラミング班</a></td>
   </tr>
   <tr>
-    <th>URL</th>
+    <th>ゲーム本体URL</th>
     <td><a href="https://beats.tus-ricora.com/">https://beats.tus-ricora.com/</a></td>
+  </tr>
+  <tr>
+    <th>ランキングURL</th>
+    <td><a href="https://beats-ir.tus-ricora.com/">https://beats-ir.tus-ricora.com/</a></td>
   </tr>
   <tr>
     <th>GitHub Repository</th>
@@ -52,7 +56,7 @@ Welcome to the ricora-beats wiki!
 <img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
 
 ## 遊び方
-**このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリのように快適にゲーム楽しむことができます。**
+**このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリのように快適にゲームを楽しめます。**
 
 ### 選曲シーン
 楽曲選択の他に、難易度や使用するキー(レーン)の数の変更、プレー設定、IR(インターネットランキング)へのログイン、クレジットの閲覧などを行えます。
@@ -95,7 +99,7 @@ Welcome to the ricora-beats wiki!
 
 アカウントを作成し認証を行うとプレーの結果がランキングサーバーに送信されるようになります。また、送信されたスコアを元に総合順位が計算されます。
 
-後日ランキングの閲覧に特化したWebサイトが公開される予定です。
+楽曲別、総合ランキングは[RICORA Beats IR](https://beats.tus-ricora.com/)で確認できます。
 
 ### プレーシーン
 
