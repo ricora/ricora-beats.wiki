@@ -52,7 +52,7 @@ Welcome to the ricora-beats wiki!
 <img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
 
 ## 遊び方
-**このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリかのように快適にゲーム楽しむことができます。**
+**このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリのように快適にゲーム楽しむことができます。**
 
 ### 選曲シーン
 楽曲選択の他に、難易度や使用するキー(レーン)の数の変更、プレー設定、IR(インターネットランキング)へのログイン、クレジットの閲覧などを行えます。
