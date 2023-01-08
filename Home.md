@@ -1,7 +1,7 @@
 Welcome to the ricora-beats wiki!
 
 <h1 align="center">
-  <img src="https://user-images.githubusercontent.com/52315048/206750919-6f17d01a-fac2-4dfe-96f1-e8021f90ed78.png" width="720px" height="360px" alt="RICORA Beats">
+  <img src="https://user-images.githubusercontent.com/52315048/210693303-e131e331-78b8-4e3a-897b-18d16908d5b0.png" style="width: 100%" alt="RICORA Beats">
 </h1>
 
 ## ゲーム概要
