@@ -49,11 +49,11 @@ Welcome to the ricora-beats wiki!
 [RICORA Beats](https://github.com/RICORA/ricora-beats/)は[東京理科大学 電子計算機研究会RICORA](https://tus-ricora.com/)の有志部員によって制作された音楽(リズム)ゲームです。より多くの人にプレーしてほしいという思想の元、導入の敷居が低い[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)対応のWebアプリとして開発され、タッチ操作とキーボード操作のどちらでも遊べるマルチプラットフォームアプリとして設計されています。楽曲を<a href="https://music.tus-ricora.com/">音楽班</a>が、プログラムを<a href="https://alg.tus-ricora.com/">プログラミング班</a>が主に担当しています。
 
 ### スクリーンショット
-<img src="https://user-images.githubusercontent.com/52315048/210118812-0bcff5a4-607b-4555-ac3b-952f46aef926.png" width="640px" height="360px">
-<img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px" height="360px">
-<img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
-<img src="https://user-images.githubusercontent.com/52315048/210119985-7a97cdd7-e0c7-47eb-a664-34d072292452.png" width="640px" height="360px">
-<img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210118812-0bcff5a4-607b-4555-ac3b-952f46aef926.png" width="640px">
+<img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px">
+<img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px">
+<img src="https://user-images.githubusercontent.com/52315048/210119985-7a97cdd7-e0c7-47eb-a664-34d072292452.png" width="640px">
+<img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px">
 
 ## 遊び方
 **このゲームは[PWA](https://developer.mozilla.org/ja/docs/Web/Progressive_web_apps)に対応しております。特にスマホでは、Webブラウザのメニューからホーム画面に追加をすることで、フルスクリーンでネイティブアプリのように快適にゲームを楽しめます。**
@@ -61,7 +61,7 @@ Welcome to the ricora-beats wiki!
 ### 選曲シーン
 楽曲選択の他に、難易度や使用するキー(レーン)の数の変更、プレー設定、IR(インターネットランキング)へのログイン、クレジットの閲覧などを行えます。
 
-<img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210120164-84ad19b2-6bda-4a44-a111-e4c762b6a7e3.png" width="640px">
 
 #### 難易度
 難易度は以下の4つから選びます。
@@ -89,13 +89,13 @@ Welcome to the ricora-beats wiki!
 
 #### プレー設定
 
-<img src="https://user-images.githubusercontent.com/52315048/210120548-bdf6b5a2-071f-4e10-80d6-3d51ed91e9cb.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210120548-bdf6b5a2-071f-4e10-80d6-3d51ed91e9cb.png" width="640px">
 
 ノーツの速さや見た目を変更できます。
 
 #### IR(インターネットランキング)
 
-<img src="https://user-images.githubusercontent.com/52315048/210120635-ac83a978-eb1f-4d85-ad7b-54535dd17d8a.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210120635-ac83a978-eb1f-4d85-ad7b-54535dd17d8a.png" width="640px">
 
 アカウントを作成し認証を行うとプレーの結果がランキングサーバーに送信されるようになります。また、送信されたスコアを元に総合順位が計算されます。
 
@@ -103,19 +103,19 @@ Welcome to the ricora-beats wiki!
 
 ### プレーシーン
 
-<img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210119143-7ece6a92-8cd1-4b67-8460-744f099a6e54.png" width="640px">
 
 ノーツが画面下の赤いラインに重なるタイミングでタッチまたはキーボード入力を行います。ノーツには通常ノーツと長押しノーツの2種類があり、長押しノーツは終点が赤いラインを通過するまで入力を続けてください。また長押しノーツは終点ぴったりで入力を止める必要はありません。
 
 タッチ操作の場合、階段状に配置されたノーツはなぞる(スワイプ)ことでも処理できます。
 
-<img src="https://user-images.githubusercontent.com/52315048/210121270-d2f9ccfe-9ffd-4e2b-8510-0e9c6639706f.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210121270-d2f9ccfe-9ffd-4e2b-8510-0e9c6639706f.png" width="640px">
 
 各レーンに対応するキーはプレー開始前に割り当てが表示されます。
 
 ### リザルトシーン
 
-<img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px" height="360px">
+<img src="https://user-images.githubusercontent.com/52315048/210120049-f98f929a-8ec8-48f9-831d-2794225f568c.png" width="640px">
 
 プレーの結果を確認できます。
 
