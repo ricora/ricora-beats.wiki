@@ -79,13 +79,13 @@ Welcome to the ricora-beats wiki!
 キーの数は以下の4つから選びます。キーボードでのプレイの場合に使用するキーはそれぞれ以下の通りです。
 
 - ![4 KEYS](https://user-images.githubusercontent.com/52315048/210130305-a2067246-3b94-460d-bd6a-8b30c36e928b.png)
-  - `D`, `F`, `J`, `K`
+  - <kbd>D</kbd>, <kbd>F</kbd>, <kbd>J</kbd>, <kbd>K</kbd>
 - ![5 KEYS](https://user-images.githubusercontent.com/52315048/210130306-4766e5e5-542e-480c-bc3c-432c1b66507d.png)
-  - `D`, `F`, `SPACE`, `J`, `K`
+  - <kbd>D</kbd>, <kbd>F</kbd>, <kbd>SPACE</kbd>, <kbd>J</kbd>, <kbd>K</kbd>
 - ![6 KEYS](https://user-images.githubusercontent.com/52315048/210130310-22596779-ca6f-4c84-a9df-afdd38748111.png)
-  - `S`, `D`, `F`, `J`, `K`, `L`
+  - <kbd>S</kbd>, <kbd>D</kbd>, <kbd>F</kbd>, <kbd>J</kbd>, <kbd>K</kbd>, <kbd>L</kbd>
 - ![7 KEYS](https://user-images.githubusercontent.com/52315048/210130311-470694bc-3856-446f-bb08-b6a3efe56157.png)
-  - `S`, `D`, `F`, `SPACE`, `J`, `K`, `L`
+  - <kbd>S</kbd>, <kbd>D</kbd>, <kbd>F</kbd>, <kbd>SPACE</kbd>, <kbd>J</kbd>, <kbd>K</kbd>, <kbd>L</kbd>
 
 #### プレー設定
 
